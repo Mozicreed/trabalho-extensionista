@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Painel do Administrador</title>
+<link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+<header class="topo">
+  <h1>🛡️ Painel do Administrador</h1>
+  <button id="logoutBtn">Sair</button>
+</header>
+
+<main class="cards">
+
+  <!--  RESERVAS -->
+  <section class="card">
+    <h2>🪑 Reservas</h2>
+
+    <div class="form">
+      <input id="mesa" placeholder="Mesa">
+      <input id="data" type="date">
+      <input id="hora" type="time">
+      <button id="addReserva">Salvar Reserva</button>
+    </div>
+
+    <ul id="listaReservas"></ul>
+  </section>
+
+  <!-- METAS  -->
+  <section class="card">
+    <h2>🎯 Metas</h2>
+
+    <div class="form">
+      <input id="tituloMeta" placeholder="Título da meta">
+      <input id="valorMeta" placeholder="Valor">
+      <button id="addMeta">Salvar Meta</button>
+    </div>
+
+    <ul id="listaMetas"></ul>
+  </section>
+
+  <!--  AVISOS  -->
+  <section class="card">
+    <h2>📢 Avisos</h2>
+
+    <div class="form">
+      <input id="aviso" placeholder="Digite o aviso">
+      <button id="addAviso">Salvar Aviso</button>
+    </div>
+
+    <ul id="listaAvisos"></ul>
+  </section>
+
+</main>
+
+<script type="module" src="CSS/js/dashboard-adm.js"></script>
+</body>
+</html>

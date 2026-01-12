@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Painel do Gerente</title>
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+<header class="topo">
+  <h1>📊 Painel do Gerente</h1>
+  <button id="logoutBtn">Sair</button>
+</header>
+
+<section class="cards">
+
+  <!-- RESERVAS -->
+  <div class="card">
+    <h2>🪑 Reservas</h2>
+
+    <input id="mesa" placeholder="Mesa">
+    <input id="data" type="date">
+    <input id="hora" type="time">
+    <button id="addReserva">Salvar Reserva</button>
+
+    <ul id="listaReservas"></ul>
+  </div>
+
+  <!-- METAS -->
+  <div class="card">
+    <h2>🎯 Metas de Vendas</h2>
+
+    <input id="tituloMeta" placeholder="Título da meta">
+    <input id="valorMeta" placeholder="Valor da meta">
+    <button id="addMeta">Salvar Meta</button>
+
+    <ul id="listaMetas"></ul>
+  </div>
+
+  <!-- AVISOS -->
+  <div class="card">
+    <h2>📢 Avisos</h2>
+
+    <input id="aviso" placeholder="Digite o aviso">
+    <button id="addAviso">Salvar Aviso</button>
+
+    <ul id="listaAvisos"></ul>
+  </div>
+
+</section>
+
+<script type="module" src="CSS/js/dashboard-gerente.js"></script>
+</body>
+</html>

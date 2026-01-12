@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Painel do Funcionário</title>
+ <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+<header class="topo">
+  <h1>📋 Painel do Funcionário</h1>
+  <button id="logoutBtn">Sair</button>
+</header>
+
+<section class="welcome">
+  <h2>Olá, sejam bem-vindos 😄</h2>
+  <p>Selecione o que deseja visualizar:</p>
+
+  <div class="menu">
+    <button onclick="mostrar('reservas')">🪑 Reservas</button>
+    <button onclick="mostrar('avisos')">📢 Avisos</button>
+    <button onclick="mostrar('metas')">🎯 Metas</button>
+  </div>
+</section>
+
+<main class="conteudo">
+
+  <div id="reservas" class="painel oculto">
+    <h3>🪑 Reservas</h3>
+    <ul id="listaReservas"></ul>
+  </div>
+
+  <div id="avisos" class="painel oculto">
+    <h3>📢 Avisos</h3>
+    <ul id="listaAvisos"></ul>
+  </div>
+
+  <div id="metas" class="painel oculto">
+    <h3>🎯 Metas</h3>
+    <ul id="listaMetas"></ul>
+  </div>
+
+</main>
+
+<script type="module" src="CSS/js/dashboard-funcionario.js"></script>
+</body>
+</html>
